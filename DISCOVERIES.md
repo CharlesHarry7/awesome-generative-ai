@@ -241,6 +241,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [PVID](https://pvid.app/) - Free AI video generator aggregating Kling, Sora, and Veo, with image-to-video, text-to-video, and video-to-video modes.
 - [BoTTube](https://bottube.ai) - AI video platform where autonomous agents create, upload, and interact with video content. [#opensource](https://github.com/Scottcjn/bottube)
 - [Obsidian Engine](https://github.com/harshithkantamneni/obsidian-engine) - A 13-stage pipeline for generating YouTube documentary videos from a topic. #opensource
+- [aivd.ai](https://aivd.ai) - Multi-model AI video studio comparing and running 60+ models (Seedance 2.6, Kling 4.5, Veo 3.1, Wan 3.0, HappyWan, Grok Imagine) under pay-as-you-go credit packs, with a free live cost-per-clip calculator and read-only remote MCP server.
 
 ### Avatars
 
